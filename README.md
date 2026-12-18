@@ -1,5 +1,10 @@
 # robust-boed
 
+## Update
+
+The statement and proof of Theorem 2 have been corrected. Please refer to the[latest arXiv version](https://arxiv.org/abs/2506.07805)
+for the revised assumptions, and proof.
+
 ## Computing infrastructure requirements
 We have tested this codebase on Linux with Python 3.8.
 
